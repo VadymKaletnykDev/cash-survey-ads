@@ -1,10 +1,17 @@
 // Provider Configuration
 // Replace with your actual API credentials
 
+// Debug environment variables
+console.log('Environment variables:', {
+  ADSLOT_ID: process.env.EXPO_PUBLIC_AYET_ADSLOT_ID,
+  API_KEY: process.env.EXPO_PUBLIC_AYET_API_KEY ? 'SET' : 'NOT SET',
+  SANDBOX_MODE: process.env.EXPO_PUBLIC_AYET_SANDBOX_MODE
+});
+
 export const PROVIDER_CONFIG = {
   AYET_STUDIOS: {
-    ADSLOT_ID: process.env.EXPO_PUBLIC_AYET_ADSLOT_ID,
-    API_KEY: process.env.EXPO_PUBLIC_AYET_API_KEY,
+    ADSLOT_ID: process.env.EXPO_PUBLIC_AYET_ADSLOT_ID || '22731',
+    API_KEY: process.env.EXPO_PUBLIC_AYET_API_KEY || 'YOUR_API_KEY',
     SANDBOX_MODE: process.env.EXPO_PUBLIC_AYET_SANDBOX_MODE === 'true',
   },
   
